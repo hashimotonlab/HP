@@ -1,6 +1,18 @@
 // ニュース追加時更新
 const newsList = [
     {
+    date: "2026/12/18",
+    title: "山本凪人と宮﨑莉緒が若手講演奨励賞を受賞しました。",
+    content: "",
+    url: "./update/award/2026/zairyoutokankyoutouronkai-2026-12-16/"  // ← ある場合だけリンク
+  },
+  {
+    date: "2026/12/18",
+    title: "2026年度メンバーの写真追加しました。",
+    content: "",
+    url: "./update/member/2026/"  // ← ある場合だけリンク
+  },
+  {
     date: "2026/11/03",
     title: "銀山温泉への出張の写真追加しました。",
     content: "",
@@ -16,13 +28,13 @@ const newsList = [
     date: "2026/09/08",
     title: "出口青空が、年次論文奨励賞を受賞しました。",
     content: "",
-    url: "./update/award/2026/jci-nenzironbunAward-2026-09-08-deguchi"  // ← ある場合だけリンク
+    url: "./update/award/2026/jci-nenzironbunAward-2026-09-08-deguchi/"  // ← ある場合だけリンク
   },
   {
     date: "2026/07/15",
-    title: "宮崎莉緒が、若手技術者優秀発表賞を受賞しました。",
+    title: "宮﨑莉緒が、若手技術者優秀発表賞を受賞しました。",
     content: "",
-    url: "./update/award/2026/boushokuAward-2026-07-03-miyazaki"  // ← ある場合だけリンク
+    url: "./update/award/2026/boushokuAward-2026-07-03-miyazaki/"  // ← ある場合だけリンク
   },
   {
     date: "2026/07/08",
@@ -43,6 +55,7 @@ const newsList = [
     content: "",
     url: "./update/event/2026/20260419spring_oc/", // ← ある場合だけリンク
   }
+  // ↓2025年度=================================================================================================================================
   ,
   {
     date: "2026/01/13",
@@ -74,12 +87,16 @@ const membersList = [
     year: "2025",
     url: "./2025/"  // ← ある場合だけリンク
   },
+  {
+    year: "2026",
+    url: "./2026/"  // ← ある場合だけリンク
+  },
 
 ];
 
 // イベント写真追加したときに更新(event.html視点)
 const eventList = [
-    {
+  {
     date: "2026/11/03",
     title: "銀山温泉への出張",
     content: "2026年10月10日～16日に銀山温泉へ出張した際の写真を追加しました。",
